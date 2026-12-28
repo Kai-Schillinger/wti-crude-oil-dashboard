@@ -1,6 +1,6 @@
 # Forecasting WTI Crude Oil Returns
 
-[Open the interactive dashboard]("https://ubrmfjmjc9mcwxjzvlmxp7.streamlit.app/")
+[Open the interactive dashboard](https://ubrmfjmjc9mcwxjzvlmxp7.streamlit.app/)
 
 > The public demo uses a historical snapshot from December 26, 2026. Live refreshes and Gemini are disabled.
 
