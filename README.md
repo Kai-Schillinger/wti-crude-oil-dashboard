@@ -6,7 +6,7 @@
 
 I built a Python and Streamlit dashboard to forecast monthly returns on West Texas Intermediate (WTI) crude oil. I started with about 20 variables, explored thousands of potential predictors and ended up keeping just two.
 
-![Executive overview showing the WTI spot price and the December and January forecasts](images/executive-overview.png)
+![Executive overview showing the WTI spot price and the December and January forecasts](executive-overview.png)
 
 ## How I built it
 
@@ -16,7 +16,7 @@ I wrote reusable Python functions to pull data through APIs. With Codex, I turne
 
 The dashboard lets users compare forecasts, test scenarios and check data quality. I also integrated Google’s Gemini API for on-demand market briefings.
 
-![Scenario simulation showing the OLS response to lower inflation-adjusted retail sales](images/scenario-simulation.png)
+![Scenario simulation showing the OLS response to lower inflation-adjusted retail sales](scenario-simulation.png)
 
 ## Results and limitations
 
@@ -34,7 +34,7 @@ The diversified Random Forest had the lowest mean absolute error. I chose OLS fo
 
 My final model used the previous month’s closing WTI price and inflation-adjusted U.S. retail and food services sales relative to their 12-month average. In the April–November 2026 holdout, it got the direction right in four of eight months and underestimated returns by 2.85 percentage points on average. That short test and gaps in historical release dates limited what I could conclude.
 
-![Model performance over 84 validation months for OLS, the diversified Random Forest and the zero-return baseline](images/model-performance.png)
+![Model performance over 84 validation months for OLS, the diversified Random Forest and the zero-return baseline](model-performance.png)
 
 ## What I learned
 
